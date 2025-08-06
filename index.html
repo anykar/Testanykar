@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>فرم چت کاربر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="chat-widget" onclick="toggleChat()">💬</div>
+    <div id="chat-box" class="closed">
+        <div class="chat-header">پشتیبانی آنی‌کار</div>
+        <div id="chat-body"></div>
+        <div id="user-info">
+            <input type="text" id="name" placeholder="نام شما">
+            <input type="text" id="phone" placeholder="شماره موبایل">
+            <button onclick="saveUser()">شروع چت</button>
+        </div>
+        <div id="chat-input" class="hidden">
+            <input type="text" id="message" placeholder="پیام خود را بنویسید">
+            <button onclick="sendMessage()">ارسال</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
